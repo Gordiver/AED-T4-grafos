@@ -1,11 +1,11 @@
 import csv
 import math
 
-ARCHIVO_ENTRADA = "hygdata_v42.csv"  # Cambia por el nombre exacto de tu CSV
+ARCHIVO_ENTRADA = "hyg_v42_limpio.csv"  # Cambia por el nombre exacto de tu CSV
 TAMANOS = [500, 2000, 5000]          # Subconjuntos a generar (ordenados por brillo)
 
 CI_CENTINELA = -99.0
-ESTIMAR_CI_POR_TIPO = False          # Pon True si prefieres estimar ci según la letra espectral
+ESTIMAR_CI_POR_TIPO = True          # Pon True si prefieres estimar ci según la letra espectral
 
 # Valores B-V típicos aproximados para cada clase espectral
 CI_POR_TIPO = {
