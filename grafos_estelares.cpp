@@ -6,7 +6,6 @@
 #include <algorithm>
 #include <chrono>
 #include <cmath>
-#include <filesystem>
 #include <fstream>
 #include <iomanip>
 #include <iostream>
@@ -18,8 +17,6 @@
 #include <unordered_map>
 #include <utility>
 #include <vector>
-
-namespace fs = std::filesystem;
 
 constexpr double PI = 3.14159265358979323846;
 constexpr double RAD2DEG = 180.0 / PI;
@@ -631,7 +628,6 @@ std::string unir_indices(const std::vector<int>& v) {
 int main(int argc, char* argv[]) {
     std::string dir_datos = (argc >= 2) ? argv[1] : ".";
     std::string dir_out   = (argc >= 3) ? argv[2] : "resultados";
-    fs::create_directories(dir_out);
 
     const std::vector<int> tamanos = {500, 2000, 5000};
     std::vector<std::vector<Estrella>> datasets;
